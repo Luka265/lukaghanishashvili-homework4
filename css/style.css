@@ -1,0 +1,94 @@
+body{
+    background-color: #F4F6FC;
+    font-family: "Inter", sans-serif;
+}
+.blog{
+    width: 330px;
+    height: 402px;
+    border-radius: 10px;
+    margin: 100px auto;
+    box-shadow: -1px 10px 31px -1px rgba(0,0,0,0.06);
+    -webkit-box-shadow: -1px 10px 31px -1px rgba(0,0,0,0.06);
+    -moz-box-shadow: -1px 10px 31px -1px rgba(0,0,0,0.06);
+}
+.banner{
+    width: 330px;
+    height: 160px;
+    border-top-right-radius: 10px;
+    border-top-left-radius: 10px;
+}
+.info-container{
+    width: 330px;
+    height: 242px;
+    padding: 20px;
+}
+.pfp{
+    border-radius: 50%;
+    height: 32px;
+    width: 32px;
+}
+.username{
+    display: inline-block;
+    width: 114px;
+    height: 19px;
+    font-size: 16px;
+    font-weight: 500;
+    margin-left: 12px;
+    margin-bottom: 16px;
+}
+.blog-title{
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 150%;
+}
+.blog-txt{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 165%;
+    margin-top: 10px;
+    margin-bottom: 16px;
+    color: #71747B;
+}
+.readmore{
+    color: #1B54FE;
+    font-weight: 600;
+    font-size: 18px;
+}
+.confirmation{
+    width: 488px;
+    height: 195px;
+    padding: 24px 20px;
+    margin: 100px auto;
+    border-radius: 10px;
+    box-shadow: -1px 10px 31px -1px rgba(0,0,0,0.06);
+    -webkit-box-shadow: -1px 10px 31px -1px rgba(0,0,0,0.06);
+    -moz-box-shadow: -1px 10px 31px -1px rgba(0,0,0,0.06);
+}
+.confirmation-question{
+    font-size: 20px;
+    font-weight: 500;
+
+}
+.confirmation-txt{
+    font-size: 16px;
+    font-weight: 400;
+    margin: 10px 0px 32px 0px;
+    color: #71747B;
+}
+.btn{
+    width: 163px;
+    height: 43px;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+.cancel{
+    border: 1px solid #71747B;
+    color: #71747B;
+}
+.confirm{
+    background-color: #32343A;
+    color: #FFFFFF;
+    margin-left: 16px;
+}
